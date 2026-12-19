@@ -1,6 +1,6 @@
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Jay J. Ababon</h1>
-
-<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
+<p align="center">
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=itsmejay18"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/grid-header?username=itsmejay18&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F167779943%3Fu%3Dd6c45f17cd0aea8769ba452828e30c349e8f8387%26v%3D4&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/grid-header?username=itsmejay18&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F167779943%3Fu%3Dd6c45f17cd0aea8769ba452828e30c349e8f8387%26v%3D4&mode=dark&v=2026-11-11" width="100%" alt="Jay J. Ababon , @itsmejay18" /></picture></a>
+</p>
 
 <p align="center">
   <strong>Full Stack &amp; IoT Developer | Laravel • Flutter • ESP32 • Embedded Systems</strong>
@@ -32,6 +32,10 @@
 
 ## 📌 About Me
 
+<p align="center">
+<picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/grid-about?username=itsmejay18&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/grid-about?username=itsmejay18&mode=dark&v=2026-11-11" width="100%" alt="About Jay J. Ababon " /></picture>
+</p>
+
 <img align="right" alt="Coding" width="320" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif">
 
 I'm Jay, a BSIT student and aspiring software developer with hands-on experience building systems across web, mobile, desktop, IoT, embedded technologies, and blockchain-based research projects.
@@ -56,11 +60,11 @@ I enjoy transforming ideas into practical and scalable solutions that stay relia
 ## 📊 GitHub Activity
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=itsmejay18&theme=nightowl&hide_border=true&cache_seconds=86400" alt="itsmejay18's GitHub Streak" />
+<picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/grid-stats?username=itsmejay18&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/grid-stats?username=itsmejay18&mode=dark&v=2026-11-11" width="49%" alt="GitHub stats: commits, pull requests, issues, stars and repositories" /></picture>
 </p>
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=itsmejay18&theme=github-dark&mode=dark" alt="itsmejay18's Activity Graph" width="100%" />
+<picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/grid-streak?username=itsmejay18&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/grid-streak?username=itsmejay18&mode=dark&v=2026-11-11" width="100%" alt="Contribution graph with current and longest streak" /></picture>
 </p>
 
 ---
@@ -170,6 +174,14 @@ I continuously strengthen my skills through real-world projects, startup activit
 
 > 💡 Blockchain, IoT, AI, Laravel, Android, and desktop systems I built for research, startup, and real-world applications.
 
+<p align="center">
+<picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/grid-projects?username=itsmejay18&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/grid-projects?username=itsmejay18&mode=dark&v=2026-11-11" width="100%" alt="Projects" /></picture>
+</p>
+
+<p align="center">
+<a href="https://github.com/itsmejay18/itsmejay18"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/grid-card?username=itsmejay18&i=0&r=itsmejay18&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/grid-card?username=itsmejay18&i=0&r=itsmejay18&mode=dark&v=2026-11-11" width="49%" alt="itsmejay18" /></picture></a>
+</p>
+
 |  | Project | Stack | About |
 |---|---|---|---|
 | 🛡️ | **PharmaShield** | Blockchain · Smart Contract · Polygon Testnet · Web/Mobile | A blockchain-assisted healthcare and medicine verification platform designed for drug authenticity checking, patient guidance, and smart contract simulation using Polygon testnet technologies. |
@@ -213,8 +225,8 @@ I continuously strengthen my skills through real-world projects, startup activit
   </a>
 </p>
 
-<p align="center"><sub>Jay J. Ababon  · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
-
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=gradient&amp;height=100&amp;section=footer" alt="" />
+<picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/grid-footer?username=itsmejay18&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/grid-footer?username=itsmejay18&mode=dark&v=2026-11-11" width="100%" alt="git push origin main: Everything up-to-date" /></picture>
 </p>
+
+<p align="center"><sub>Made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=itsmejay18">GitSkins</a></sub></p>
