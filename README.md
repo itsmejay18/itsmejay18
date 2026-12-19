@@ -50,10 +50,7 @@ I enjoy transforming ideas into practical and scalable solutions that stay relia
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js,react,python,java,cs,mysql,docker,github&amp;theme=dark" />
-    <img alt="JavaScript, React, Python, Java, C#, MySQL, Docker, GitHub" src="https://skillicons.dev/icons?i=js,react,python,java,cs,mysql,docker,github&amp;theme=light" />
-  </picture>
+  <img alt="JavaScript, React, Python, Java, C#, MySQL, Docker, GitHub" src="https://skillicons.dev/icons?i=js,react,python,java,cs,mysql,docker,github&amp;perline=8" />
 </p>
 
 <div align="center">
