@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=gradient&amp;height=140&amp;section=header" alt="" />
+</p>
+
 <h1 align="center">Jay J. Ababon</h1>
 
 <p align="center">
@@ -6,6 +10,10 @@
 
 <p align="center">
   BSIT student building practical, user-centered systems across web, mobile, IoT, desktop, and embedded technologies.
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;pause=1000&amp;color=58A6FF&amp;center=true&amp;width=600&amp;lines=Full-Stack+Developer;IoT+%26+Embedded+Systems;Laravel+%E2%80%A2+Flutter+%E2%80%A2+ESP32" alt="Full-Stack Developer, IoT and Embedded Systems, Laravel, Flutter, ESP32" />
 </p>
 
 <p align="center">
@@ -77,6 +85,19 @@ I continuously strengthen my skills through real-world projects, startup activit
 
 ---
 
+## 📊 GitHub Stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=itsmejay18&amp;show_icons=true&amp;include_all_commits=true&amp;count_private=true" alt="GitHub stats of itsmejay18" />
+  <img height="165" src="https://streak-stats.demolab.com/?user=itsmejay18" alt="GitHub streak of itsmejay18" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=itsmejay18&amp;layout=compact&amp;langs_count=7" alt="Top languages of itsmejay18" />
+</p>
+
+---
+
 ## 📜 Certifications
 
 | Certificate | Organization | Year |
@@ -142,4 +163,8 @@ I continuously strengthen my skills through real-world projects, startup activit
   <a href="https://www.buymeacoffee.com/Astra12" target="_blank">
     <img src="https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" alt="Buy me a coffee" />
   </a>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=gradient&amp;height=100&amp;section=footer" alt="" />
 </p>
