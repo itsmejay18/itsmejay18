@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/grid-about?username=itsmejay18&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/grid-about?username=itsmejay18&mode=dark&v=2026-11-11" width="100%" alt="About Jay J. Ababon " /></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/neofetch?username=itsmejay18&theme=github-dark&role=Full+Stack+%26+IoT+Developer&mode=light" /><img src="https://www.gitskins.com/api/section/neofetch?username=itsmejay18&theme=github-dark&role=Full+Stack+%26+IoT+Developer&mode=dark" width="100%" alt="About Jay J. Ababon - neofetch profile card" /></picture>
 </p>
 
 <p align="center">
