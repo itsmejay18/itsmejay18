@@ -88,12 +88,7 @@ I continuously strengthen my skills through real-world projects, startup activit
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=itsmejay18&amp;show_icons=true&amp;include_all_commits=true&amp;count_private=true" alt="GitHub stats of itsmejay18" />
   <img height="165" src="https://streak-stats.demolab.com/?user=itsmejay18" alt="GitHub streak of itsmejay18" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=itsmejay18&amp;layout=compact&amp;langs_count=7" alt="Top languages of itsmejay18" />
 </p>
 
 ---
