@@ -53,15 +53,10 @@ I enjoy transforming ideas into practical and scalable solutions that stay relia
 
 ---
 
-## 📊 GitHub Stats & Trophies
+## 📊 GitHub Activity
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=itsmejay18&theme=github-dark&mode=dark" alt="itsmejay18's GitHub Stats" width="49%" />
-  <img src="https://streak-stats.demolab.com/?user=itsmejay18&theme=nightowl&hide_border=true&cache_seconds=86400" alt="itsmejay18's GitHub Streak" width="49%" />
-</p>
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=itsmejay18&theme=github-dark&mode=dark" alt="Top Languages" />
+  <img src="https://streak-stats.demolab.com/?user=itsmejay18&theme=nightowl&hide_border=true&cache_seconds=86400" alt="itsmejay18's GitHub Streak" />
 </p>
 
 <p align="center">
@@ -84,16 +79,6 @@ I enjoy transforming ideas into practical and scalable solutions that stay relia
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/solidity/solidity-original.svg" alt="Solidity" width="48" height="48" style="margin: 4px;" />
 </p>
 
-<p align="center">
-  <strong>Languages:</strong><br/>
-  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&amp;logo=javascript&amp;logoColor=black" />
-  <img alt="PHP" src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&amp;logo=php&amp;logoColor=white" />
-  <img alt="C#" src="https://img.shields.io/badge/C%23-239120?style=flat-square&amp;logo=csharp&amp;logoColor=white" />
-  <img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&amp;logo=openjdk&amp;logoColor=white" />
-  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" />
-  <img alt="Dart" src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&amp;logo=dart&amp;logoColor=white" />
-  <img alt="Solidity" src="https://img.shields.io/badge/Solidity-363636?style=flat-square&amp;logo=solidity&amp;logoColor=white" />
-</p>
 
 ### Frontend
 
@@ -104,13 +89,6 @@ I enjoy transforming ideas into practical and scalable solutions that stay relia
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flutter/flutter-original.svg" alt="Flutter" width="48" height="48" style="margin: 4px;" />
 </p>
 
-<p align="center">
-  <strong>Frontend:</strong><br/>
-  <img alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&amp;logo=html5&amp;logoColor=white" />
-  <img alt="CSS3" src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&amp;logo=css3&amp;logoColor=white" />
-  <img alt="React" src="https://img.shields.io/badge/React-20232A?style=flat-square&amp;logo=react&amp;logoColor=61DAFB" />
-  <img alt="Flutter" src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&amp;logo=flutter&amp;logoColor=white" />
-</p>
 
 ### Backend
 
@@ -122,29 +100,16 @@ I enjoy transforming ideas into practical and scalable solutions that stay relia
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/supabase/supabase-original.svg" alt="Supabase" width="48" height="48" style="margin: 4px;" />
 </p>
 
-<p align="center">
-  <strong>Backend:</strong><br/>
-  <img alt="Laravel" src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&amp;logo=laravel&amp;logoColor=white" />
-  <img alt="MySQL" src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&amp;logo=mysql&amp;logoColor=white" />
-  <img alt="SQLite" src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&amp;logo=sqlite&amp;logoColor=white" />
-  <img alt="Firebase" src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&amp;logo=firebase&amp;logoColor=black" />
-  <img alt="Supabase" src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&amp;logo=supabase&amp;logoColor=white" />
-</p>
 
 ### DevOps
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="48" height="48" style="margin: 4px;" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" />
-</p>
-
-<p align="center">
-  <strong>DevOps:</strong><br/>
-  <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=flat-square&amp;logo=git&amp;logoColor=white" />
-  <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&amp;logo=docker&amp;logoColor=white" />
   <img alt="GitHub Desktop" src="https://img.shields.io/badge/GitHub%20Desktop-8034A9?style=flat-square&amp;logo=github&amp;logoColor=white" />
   <img alt="Laravel Herd" src="https://img.shields.io/badge/Laravel%20Herd-00A36C?style=flat-square&amp;logo=laravel&amp;logoColor=white" />
 </p>
+
 
 ### Security
 
@@ -152,16 +117,11 @@ I enjoy transforming ideas into practical and scalable solutions that stay relia
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="48" height="48" style="margin: 4px;" />
 </p>
 
-<p align="center">
-  <strong>Security:</strong><br/>
-  <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&amp;logo=linux&amp;logoColor=black" />
-</p>
 
 ### Blockchain
 
 <p align="center">
-  <strong>Blockchain:</strong><br/>
-  <img alt="Polygon PoS" src="https://img.shields.io/badge/Polygon%20PoS-8247E5?style=flat-square&amp;logo=polygon&amp;logoColor=white" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/polygon/polygon-original.svg" alt="Polygon PoS" width="48" height="48" style="margin: 4px;" />
 </p>
 
 ### Development Tools
@@ -171,17 +131,10 @@ I enjoy transforming ideas into practical and scalable solutions that stay relia
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/visualstudio/visualstudio-original.svg" alt="Visual Studio 2022" width="48" height="48" style="margin: 4px;" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/androidstudio/androidstudio-original.svg" alt="Android Studio" width="48" height="48" style="margin: 4px;" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/arduino/arduino-original.svg" alt="Arduino" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pycharm/pycharm-original.svg" alt="PyCharm" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/netbeans/netbeans-original.svg" alt="Apache NetBeans" width="48" height="48" style="margin: 4px;" />
 </p>
 
-<p align="center">
-  <strong>Development Tools:</strong><br/>
-  <img alt="VS Code" src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&amp;logo=visualstudiocode&amp;logoColor=white" />
-  <img alt="Visual Studio 2022" src="https://img.shields.io/badge/Visual%20Studio%202022-5C2D91?style=flat-square&amp;logo=visualstudio&amp;logoColor=white" />
-  <img alt="Android Studio" src="https://img.shields.io/badge/Android%20Studio-3DDC84?style=flat-square&amp;logo=androidstudio&amp;logoColor=white" />
-  <img alt="Arduino" src="https://img.shields.io/badge/Arduino-00878F?style=flat-square&amp;logo=arduino&amp;logoColor=white" />
-  <img alt="Apache NetBeans" src="https://img.shields.io/badge/Apache%20NetBeans-1B6AC6?style=flat-square&amp;logo=apachenetbeanside&amp;logoColor=white" />
-  <img alt="PyCharm" src="https://img.shields.io/badge/PyCharm-000000?style=flat-square&amp;logo=pycharm&amp;logoColor=white" />
-</p>
 
 ---
 
