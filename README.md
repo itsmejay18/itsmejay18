@@ -1,7 +1,7 @@
 <h1 align="center">Jay J. Ababon</h1>
 
 <p align="center">
-  <strong>Full Stack &amp; IoT Developer | Laravel • Flutter • IOT • Embedded Systems</strong>
+  <strong>Full Stack &amp; IoT Developer | Laravel • Flutter • ESP32 • Embedded Systems</strong>
 </p>
 
 <p align="center">
@@ -49,34 +49,12 @@ I enjoy transforming ideas into practical and scalable solutions that stay relia
 
 ## 🛠️ Tech Stack
 
-<table align="center">
-  <tr>
-    <td align="center" width="72">
-      <img src="https://techstack-generator.vercel.app/js-icon.svg" alt="JavaScript" width="65" height="65" />
-    </td>
-    <td align="center" width="72">
-      <img src="https://techstack-generator.vercel.app/react-icon.svg" alt="React" width="65" height="65" />
-    </td>
-    <td align="center" width="72">
-      <img src="https://techstack-generator.vercel.app/python-icon.svg" alt="Python" width="65" height="65" />
-    </td>
-    <td align="center" width="72">
-      <img src="https://techstack-generator.vercel.app/java-icon.svg" alt="Java" width="65" height="65" />
-    </td>
-    <td align="center" width="72">
-      <img src="https://techstack-generator.vercel.app/csharp-icon.svg" alt="C#" width="65" height="65" />
-    </td>
-    <td align="center" width="72">
-      <img src="https://techstack-generator.vercel.app/mysql-icon.svg" alt="MySQL" width="65" height="65" />
-    </td>
-    <td align="center" width="72">
-      <img src="https://techstack-generator.vercel.app/docker-icon.svg" alt="Docker" width="65" height="65" />
-    </td>
-    <td align="center" width="72">
-      <img src="https://techstack-generator.vercel.app/github-icon.svg" alt="GitHub" width="65" height="65" />
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js,react,python,java,cs,mysql,docker,github&amp;theme=dark" />
+    <img alt="JavaScript, React, Python, Java, C#, MySQL, Docker, GitHub" src="https://skillicons.dev/icons?i=js,react,python,java,cs,mysql,docker,github&amp;theme=light" />
+  </picture>
+</p>
 
 <div align="center">
 
@@ -161,4 +139,4 @@ I continuously strengthen my skills through real-world projects, startup activit
   <a href="https://github.com/itsmejay18" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
-</p>
+</p>
