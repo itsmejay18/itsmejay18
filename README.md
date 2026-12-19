@@ -1,8 +1,6 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=gradient&amp;height=140&amp;section=header" alt="" />
-</p>
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Jay J. Ababon</h1>
 
-<h1 align="center">Jay J. Ababon</h1>
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 <p align="center">
   <strong>Full Stack &amp; IoT Developer | Laravel • Flutter • ESP32 • Embedded Systems</strong>
@@ -32,7 +30,7 @@
 
 ---
 
-## 🧑‍💻 About Me
+## 📌 About Me
 
 <img align="right" alt="Coding" width="320" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif">
 
@@ -55,10 +53,35 @@ I enjoy transforming ideas into practical and scalable solutions that stay relia
 
 ---
 
-## 🛠️ Tech Stack
+## 📊 GitHub Stats & Trophies
 
 <p align="center">
-  <img width="440" alt="JavaScript, React, Python, Java, C#, MySQL, Docker, GitHub" src="https://skillicons.dev/icons?i=js,react,python,java,cs,mysql,docker,github&amp;perline=8" />
+  <img src="https://www.gitskins.com/api/section/stats?username=itsmejay18&theme=github-dark&mode=dark" alt="itsmejay18's GitHub Stats" width="49%" />
+  <img src="https://streak-stats.demolab.com/?user=itsmejay18&theme=nightowl&hide_border=true&cache_seconds=86400" alt="itsmejay18's GitHub Streak" width="49%" />
+</p>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=itsmejay18&theme=github-dark&mode=dark" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=itsmejay18&theme=github-dark&mode=dark" alt="itsmejay18's Activity Graph" width="100%" />
+</p>
+
+---
+
+## 🛠️ Languages & Tools
+
+### Languages
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="C#" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dart/dart-original.svg" alt="Dart" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/solidity/solidity-original.svg" alt="Solidity" width="48" height="48" style="margin: 4px;" />
 </p>
 
 <p align="center">
@@ -72,12 +95,31 @@ I enjoy transforming ideas into practical and scalable solutions that stay relia
   <img alt="Solidity" src="https://img.shields.io/badge/Solidity-363636?style=flat-square&amp;logo=solidity&amp;logoColor=white" />
 </p>
 
+### Frontend
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flutter/flutter-original.svg" alt="Flutter" width="48" height="48" style="margin: 4px;" />
+</p>
+
 <p align="center">
   <strong>Frontend:</strong><br/>
   <img alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&amp;logo=html5&amp;logoColor=white" />
   <img alt="CSS3" src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&amp;logo=css3&amp;logoColor=white" />
   <img alt="React" src="https://img.shields.io/badge/React-20232A?style=flat-square&amp;logo=react&amp;logoColor=61DAFB" />
   <img alt="Flutter" src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&amp;logo=flutter&amp;logoColor=white" />
+</p>
+
+### Backend
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/laravel/laravel-original.svg" alt="Laravel" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sqlite/sqlite-original.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/firebase/firebase-original.svg" alt="Firebase" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/supabase/supabase-original.svg" alt="Supabase" width="48" height="48" style="margin: 4px;" />
 </p>
 
 <p align="center">
@@ -89,6 +131,13 @@ I enjoy transforming ideas into practical and scalable solutions that stay relia
   <img alt="Supabase" src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&amp;logo=supabase&amp;logoColor=white" />
 </p>
 
+### DevOps
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" />
+</p>
+
 <p align="center">
   <strong>DevOps:</strong><br/>
   <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=flat-square&amp;logo=git&amp;logoColor=white" />
@@ -97,14 +146,31 @@ I enjoy transforming ideas into practical and scalable solutions that stay relia
   <img alt="Laravel Herd" src="https://img.shields.io/badge/Laravel%20Herd-00A36C?style=flat-square&amp;logo=laravel&amp;logoColor=white" />
 </p>
 
+### Security
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="48" height="48" style="margin: 4px;" />
+</p>
+
 <p align="center">
   <strong>Security:</strong><br/>
   <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&amp;logo=linux&amp;logoColor=black" />
 </p>
 
+### Blockchain
+
 <p align="center">
   <strong>Blockchain:</strong><br/>
   <img alt="Polygon PoS" src="https://img.shields.io/badge/Polygon%20PoS-8247E5?style=flat-square&amp;logo=polygon&amp;logoColor=white" />
+</p>
+
+### Development Tools
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/visualstudio/visualstudio-original.svg" alt="Visual Studio 2022" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/androidstudio/androidstudio-original.svg" alt="Android Studio" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/arduino/arduino-original.svg" alt="Arduino" width="48" height="48" style="margin: 4px;" />
 </p>
 
 <p align="center">
@@ -124,14 +190,6 @@ I enjoy transforming ideas into practical and scalable solutions that stay relia
 I value clean architecture, maintainable codebases, dependable release pipelines, and practical documentation. I focus on developing systems that stay fast, scalable, reliable, and easy to improve over time.
 
 I continuously strengthen my skills through real-world projects, startup activities, research-based systems, and commission work involving Laravel, Android, Flutter, IoT, embedded systems, and smart device integration.
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://streak-stats.demolab.com/?user=itsmejay18" alt="GitHub streak of itsmejay18" />
-</p>
 
 ---
 
@@ -173,7 +231,7 @@ I continuously strengthen my skills through real-world projects, startup activit
 
 ---
 
-## 🌐 Connect With Me
+## 🔗 Connect with Me
 
 <p align="center">
   <a href="https://www.linkedin.com/in/jay-j-ababon-2644743a2/" target="_blank">
@@ -201,6 +259,8 @@ I continuously strengthen my skills through real-world projects, startup activit
     <img src="https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" alt="Buy me a coffee" />
   </a>
 </p>
+
+<p align="center"><sub>Jay J. Ababon  · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=gradient&amp;height=100&amp;section=footer" alt="" />
