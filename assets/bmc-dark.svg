@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="84" viewBox="0 0 300 84" role="img" aria-label="Buy Me a Coffee">
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
+@keyframes cgbdkpop{0%{opacity:0;transform:scale(.2)}2.7%{opacity:1;transform:scale(1.18)}4.5%{opacity:1;transform:scale(1)}83%{opacity:1;transform:scale(1)}86.5%{opacity:0;transform:scale(.2)}100%{opacity:0;transform:scale(.2)}}
+@keyframes cgbdkfade{0%{opacity:0;transform:translateY(6px)}4.5%{opacity:1;transform:translateY(0)}83%{opacity:1;transform:translateY(0)}86.5%{opacity:0;transform:translateY(6px)}100%{opacity:0;transform:translateY(6px)}}
+.cgbdpop{animation:cgbdkpop 10s ease-out infinite backwards;transform-box:fill-box;transform-origin:center}
+.cgbdfade{animation:cgbdkfade 10s ease-out infinite backwards}
+.cgbdd10{animation-delay:0.2s}
+.cgbdd13{animation-delay:0.26s}
+.cgbdd15{animation-delay:0.3s}
+.cgbdd18{animation-delay:0.36s}
+.cgbdd25{animation-delay:0.5s}
+.cgbdd30{animation-delay:0.6s}
+.cgbdd35{animation-delay:0.7s}
+.cgbdd40{animation-delay:0.8s}
+.cgbdd43{animation-delay:0.86s}
+.cgbdd45{animation-delay:0.9s}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x="0.5" y="0.5" width="299" height="83" rx="14" fill="#0A140D" stroke="#1A2E1F" stroke-width="1"/>
+<rect x="26" y="25" width="14" height="14" rx="2.4" fill="#006D32" class="cgbdpop cgbdd10"/><rect x="43" y="25" width="14" height="14" rx="2.4" fill="#26A641" class="cgbdpop cgbdd13"/><rect x="26" y="42" width="14" height="14" rx="2.4" fill="#26A641" class="cgbdpop cgbdd15"/><rect x="43" y="42" width="14" height="14" rx="2.4" fill="#39D353" class="cgbdpop cgbdd18"/><text x="76" y="51" font-size="18" font-weight="700" fill="#EEF8F0" class="cgbdfade cgbdd18">Buy Me a Coffee</text><rect x="256" y="27" width="5" height="5" rx="1" fill="#26A641" class="cgbdpop cgbdd40"/><rect x="262" y="27" width="5" height="5" rx="1" fill="#26A641" class="cgbdpop cgbdd43"/><rect x="268" y="27" width="5" height="5" rx="1" fill="#26A641" class="cgbdpop cgbdd45"/><rect x="262" y="33" width="5" height="5" rx="1" fill="#26A641" class="cgbdpop cgbdd40"/><rect x="268" y="33" width="5" height="5" rx="1" fill="#26A641" class="cgbdpop cgbdd43"/><rect x="256" y="39" width="5" height="5" rx="1" fill="#26A641" class="cgbdpop cgbdd35"/><rect x="268" y="39" width="5" height="5" rx="1" fill="#26A641" class="cgbdpop cgbdd40"/><rect x="250" y="45" width="5" height="5" rx="1" fill="#26A641" class="cgbdpop cgbdd30"/><rect x="244" y="51" width="5" height="5" rx="1" fill="#26A641" class="cgbdpop cgbdd25"/>
+</svg>

@@ -29,6 +29,10 @@
 </p>
 
 <p align="center">
+<a href="https://www.buymeacoffee.com/Astra12"><picture><source media="(prefers-color-scheme: light)" srcset="assets/bmc-light.svg" /><img src="assets/bmc-dark.svg" width="23%" alt="Buy Me a Coffee" /></picture></a>
+</p>
+
+<p align="center">
 <picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/grid-footer?username=itsmejay18&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/grid-footer?username=itsmejay18&mode=dark&v=2026-11-11" width="100%" alt="git push origin main: Everything up-to-date" /></picture>
 </p>
 
