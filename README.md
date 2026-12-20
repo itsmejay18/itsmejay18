@@ -30,6 +30,11 @@
 
 <p align="center">
 <a href="https://www.buymeacoffee.com/Astra12"><picture><source media="(prefers-color-scheme: light)" srcset="assets/bmc-light.svg" /><img src="assets/bmc-dark.svg" width="23%" alt="Buy Me a Coffee" /></picture></a>
+<a href="https://www.linkedin.com/in/jay-j-ababon-2644743a2/"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/grid-link?username=itsmejay18&title=LinkedIn&mode=light&v=2026-12-20" /><img src="https://www.gitskins.com/api/section/grid-link?username=itsmejay18&title=LinkedIn&mode=dark&v=2026-12-20" width="23%" alt="LinkedIn" /></picture></a>
+<a href="https://web.facebook.com/jay.jemino.ababon/"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/grid-link?username=itsmejay18&title=Facebook&mode=light&v=2026-12-20" /><img src="https://www.gitskins.com/api/section/grid-link?username=itsmejay18&title=Facebook&mode=dark&v=2026-12-20" width="23%" alt="Facebook" /></picture></a>
+<a href="https://www.instagram.com/itsmejayjeminoababon/"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/grid-link?username=itsmejay18&title=Instagram&mode=light&v=2026-12-20" /><img src="https://www.gitskins.com/api/section/grid-link?username=itsmejay18&title=Instagram&mode=dark&v=2026-12-20" width="23%" alt="Instagram" /></picture></a>
+<a href="https://discord.gg/ItsMeJay"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/grid-link?username=itsmejay18&title=Discord&mode=light&v=2026-12-20" /><img src="https://www.gitskins.com/api/section/grid-link?username=itsmejay18&title=Discord&mode=dark&v=2026-12-20" width="23%" alt="Discord" /></picture></a>
+<a href="mailto:jayjeminoababon@gmail.com"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/grid-link?username=itsmejay18&title=Gmail&mode=light&v=2026-12-20" /><img src="https://www.gitskins.com/api/section/grid-link?username=itsmejay18&title=Gmail&mode=dark&v=2026-12-20" width="23%" alt="Gmail" /></picture></a>
 </p>
 
 <p align="center">
