@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="560" viewBox="0 0 1280 560" role="img" aria-label="Certifications: 12 certificates, 2025-2026">
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
+@keyframes ccdkpop{0%{opacity:0;transform:scale(.2)}2.25%{opacity:1;transform:scale(1.18)}3.75%{opacity:1;transform:scale(1)}85.83%{opacity:1;transform:scale(1)}88.75%{opacity:0;transform:scale(.2)}100%{opacity:0;transform:scale(.2)}}
+@keyframes ccdkfade{0%{opacity:0;transform:translateY(6px)}3.75%{opacity:1;transform:translateY(0)}85.83%{opacity:1;transform:translateY(0)}88.75%{opacity:0;transform:translateY(6px)}100%{opacity:0;transform:translateY(6px)}}
+.ccdp{animation:ccdkpop 12s ease-out infinite backwards;transform-box:fill-box;transform-origin:center}
+.ccdf{animation:ccdkfade 12s ease-out infinite backwards}
+.ccd0{animation-delay:0.00s}
+.ccd1{animation-delay:0.02s}
+.ccd2{animation-delay:0.04s}
+.ccd3{animation-delay:0.06s}
+.ccd4{animation-delay:0.08s}
+.ccd5{animation-delay:0.10s}
+.ccd6{animation-delay:0.12s}
+.ccd7{animation-delay:0.14s}
+.ccd8{animation-delay:0.16s}
+.ccd9{animation-delay:0.18s}
+.ccd10{animation-delay:0.20s}
+.ccd11{animation-delay:0.22s}
+.ccd12{animation-delay:0.24s}
+.ccd13{animation-delay:0.26s}
+.ccd14{animation-delay:0.28s}
+.ccd15{animation-delay:0.30s}
+.ccd16{animation-delay:0.32s}
+.ccd17{animation-delay:0.34s}
+.ccd18{animation-delay:0.36s}
+.ccd19{animation-delay:0.38s}
+.ccd20{animation-delay:0.40s}
+.ccd21{animation-delay:0.42s}
+.ccd22{animation-delay:0.44s}
+.ccd23{animation-delay:0.46s}
+.ccd24{animation-delay:0.48s}
+.ccd25{animation-delay:0.50s}
+.ccd26{animation-delay:0.52s}
+.ccd27{animation-delay:0.54s}
+.ccd28{animation-delay:0.56s}
+.ccd29{animation-delay:0.58s}
+.ccd30{animation-delay:0.60s}
+.ccd31{animation-delay:0.62s}
+.ccd32{animation-delay:0.64s}
+.ccd33{animation-delay:0.66s}
+.ccd34{animation-delay:0.68s}
+.ccd35{animation-delay:0.70s}
+.ccd36{animation-delay:0.72s}
+.ccd37{animation-delay:0.74s}
+.ccd38{animation-delay:0.76s}
+.ccd39{animation-delay:0.78s}
+.ccd40{animation-delay:0.80s}
+.ccd41{animation-delay:0.82s}
+.ccd42{animation-delay:0.84s}
+.ccd43{animation-delay:0.86s}
+.ccd44{animation-delay:0.88s}
+.ccd45{animation-delay:0.90s}
+.ccd46{animation-delay:0.92s}
+.ccd47{animation-delay:0.94s}
+.ccd48{animation-delay:0.96s}
+.ccd49{animation-delay:0.98s}
+.ccd50{animation-delay:1.00s}
+.ccd51{animation-delay:1.02s}
+.ccd52{animation-delay:1.04s}
+.ccd53{animation-delay:1.06s}
+.ccd54{animation-delay:1.08s}
+.ccd55{animation-delay:1.10s}
+.ccd56{animation-delay:1.12s}
+.ccd57{animation-delay:1.14s}
+.ccd58{animation-delay:1.16s}
+.ccd59{animation-delay:1.18s}
+.ccd60{animation-delay:1.20s}
+.ccd61{animation-delay:1.22s}
+.ccd62{animation-delay:1.24s}
+.ccd63{animation-delay:1.26s}
+.ccd64{animation-delay:1.28s}
+.ccd65{animation-delay:1.30s}
+.ccd66{animation-delay:1.32s}
+.ccd67{animation-delay:1.34s}
+.ccd68{animation-delay:1.36s}
+.ccd69{animation-delay:1.38s}
+.ccd70{animation-delay:1.40s}
+.ccd71{animation-delay:1.42s}
+.ccd72{animation-delay:1.44s}
+.ccd73{animation-delay:1.46s}
+.ccd74{animation-delay:1.48s}
+.ccd75{animation-delay:1.50s}
+.ccd76{animation-delay:1.52s}
+.ccd77{animation-delay:1.54s}
+.ccd78{animation-delay:1.56s}
+.ccd79{animation-delay:1.58s}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x="0.5" y="0.5" width="1279" height="559" rx="14" fill="#0A140D" stroke="#1A2E1F" stroke-width="1"/>
+<rect x="30" y="35" width="8" height="8" rx="1.5" fill="#006D32" class="ccdp ccd0"/>
+<rect x="30" y="46" width="8" height="8" rx="1.5" fill="#006D32" class="ccdp ccd6"/>
+<rect x="41" y="35" width="8" height="8" rx="1.5" fill="#26A641" class="ccdp ccd4"/>
+<rect x="41" y="46" width="8" height="8" rx="1.5" fill="#0E4429" class="ccdp ccd10"/>
+<rect x="52" y="35" width="8" height="8" rx="1.5" fill="#39D353" class="ccdp ccd8"/>
+<rect x="52" y="46" width="8" height="8" rx="1.5" fill="#39D353" class="ccdp ccd14"/>
+<text x="74" y="50" font-size="24" font-weight="700" fill="#EEF8F0" class="ccdf ccd8">Certifications</text>
+<text x="296" y="50" font-size="18" fill="#8FB09A" class="ccdf ccd15">12 certificates · 2025–2026</text>
+<text x="64" y="88" font-size="13" font-weight="700" fill="#8FB09A" class="ccdf ccd16">CERTIFICATE</text>
+<text x="780" y="88" font-size="13" font-weight="700" fill="#8FB09A" class="ccdf ccd17">ORGANIZATION</text>
+<text x="1246" y="88" font-size="13" font-weight="700" fill="#8FB09A" text-anchor="end" class="ccdf ccd18">YEAR</text>
+<rect x="34" y="107" width="18" height="18" rx="3" fill="#39D353" class="ccdp ccd20"/>
+<text x="64" y="122" font-size="17" fill="#EEF8F0" class="ccdf ccd21">Marketing 101: Effective Use of Tools and Branding Strategies</text>
+<text x="780" y="122" font-size="16" fill="#8FB09A" class="ccdf ccd22">IDEAS Davao</text>
+<text x="1246" y="122" font-size="17" font-weight="700" fill="#26A641" text-anchor="end" class="ccdf ccd23">2025</text>
+<rect x="34" y="131" width="1212" height="1" fill="#112016"/>
+<rect x="34" y="141" width="18" height="18" rx="3" fill="#26A641" class="ccdp ccd24"/>
+<text x="64" y="156" font-size="17" fill="#EEF8F0" class="ccdf ccd25">IDEAS Plugin Activity Participation</text>
+<text x="780" y="156" font-size="16" fill="#8FB09A" class="ccdf ccd26">DICT XI</text>
+<text x="1246" y="156" font-size="17" font-weight="700" fill="#26A641" text-anchor="end" class="ccdf ccd27">2025</text>
+<rect x="34" y="165" width="1212" height="1" fill="#112016"/>
+<rect x="34" y="175" width="18" height="18" rx="3" fill="#006D32" class="ccdp ccd28"/>
+<text x="64" y="190" font-size="17" fill="#EEF8F0" class="ccdf ccd29">OpenXAI Mini App Workshop &amp; Competition</text>
+<text x="780" y="190" font-size="16" fill="#8FB09A" class="ccdf ccd30">OpenXAI × DavaoDeFi</text>
+<text x="1246" y="190" font-size="17" font-weight="700" fill="#26A641" text-anchor="end" class="ccdf ccd31">2025</text>
+<rect x="34" y="199" width="1212" height="1" fill="#112016"/>
+<rect x="34" y="209" width="18" height="18" rx="3" fill="#0E4429" class="ccdp ccd32"/>
+<text x="64" y="224" font-size="17" fill="#EEF8F0" class="ccdf ccd33">COIL: Global Web Design</text>
+<text x="780" y="224" font-size="16" fill="#8FB09A" class="ccdf ccd34">DSSC × EVSU × UII</text>
+<text x="1246" y="224" font-size="17" font-weight="700" fill="#26A641" text-anchor="end" class="ccdf ccd35">2025</text>
+<rect x="34" y="233" width="1212" height="1" fill="#112016"/>
+<rect x="34" y="243" width="18" height="18" rx="3" fill="#8FB09A" class="ccdp ccd36"/>
+<text x="64" y="258" font-size="17" fill="#EEF8F0" class="ccdf ccd37">COIL: International Collaboration Program</text>
+<text x="780" y="258" font-size="16" fill="#8FB09A" class="ccdf ccd38">DSSC × NMU Cambodia</text>
+<text x="1246" y="258" font-size="17" font-weight="700" fill="#26A641" text-anchor="end" class="ccdf ccd39">2026</text>
+<rect x="34" y="267" width="1212" height="1" fill="#112016"/>
+<rect x="34" y="277" width="18" height="18" rx="3" fill="#39D353" class="ccdp ccd40"/>
+<text x="64" y="292" font-size="17" fill="#EEF8F0" class="ccdf ccd41">ASEAN P2A AI Hackathon Participant</text>
+<text x="780" y="292" font-size="16" fill="#8FB09A" class="ccdf ccd42">ASEAN P2A</text>
+<text x="1246" y="292" font-size="17" font-weight="700" fill="#26A641" text-anchor="end" class="ccdf ccd43">2026</text>
+<rect x="34" y="301" width="1212" height="1" fill="#112016"/>
+<rect x="34" y="311" width="18" height="18" rx="3" fill="#26A641" class="ccdp ccd44"/>
+<text x="64" y="326" font-size="17" fill="#EEF8F0" class="ccdf ccd45">Best Start-Up Award</text>
+<text x="780" y="326" font-size="16" fill="#8FB09A" class="ccdf ccd46">IDEAS Davao</text>
+<text x="1246" y="326" font-size="17" font-weight="700" fill="#26A641" text-anchor="end" class="ccdf ccd47">2025</text>
+<rect x="34" y="335" width="1212" height="1" fill="#112016"/>
+<rect x="34" y="345" width="18" height="18" rx="3" fill="#006D32" class="ccdp ccd48"/>
+<text x="64" y="360" font-size="17" fill="#EEF8F0" class="ccdf ccd49">1st Place Pitching Competition</text>
+<text x="780" y="360" font-size="16" fill="#8FB09A" class="ccdf ccd50">IDEAS Davao</text>
+<text x="1246" y="360" font-size="17" font-weight="700" fill="#26A641" text-anchor="end" class="ccdf ccd51">2025</text>
+<rect x="34" y="369" width="1212" height="1" fill="#112016"/>
+<rect x="34" y="379" width="18" height="18" rx="3" fill="#0E4429" class="ccdp ccd52"/>
+<text x="64" y="394" font-size="17" fill="#EEF8F0" class="ccdf ccd53">Provincial Pitching Competition Participant</text>
+<text x="780" y="394" font-size="16" fill="#8FB09A" class="ccdf ccd54">DICT XI</text>
+<text x="1246" y="394" font-size="17" font-weight="700" fill="#26A641" text-anchor="end" class="ccdf ccd55">2025</text>
+<rect x="34" y="403" width="1212" height="1" fill="#112016"/>
+<rect x="34" y="413" width="18" height="18" rx="3" fill="#8FB09A" class="ccdp ccd56"/>
+<text x="64" y="428" font-size="17" fill="#EEF8F0" class="ccdf ccd57">Provincial Pitching Competition Winner</text>
+<text x="780" y="428" font-size="16" fill="#8FB09A" class="ccdf ccd58">DICT XI</text>
+<text x="1246" y="428" font-size="17" font-weight="700" fill="#26A641" text-anchor="end" class="ccdf ccd59">2025</text>
+<rect x="34" y="437" width="1212" height="1" fill="#112016"/>
+<rect x="34" y="447" width="18" height="18" rx="3" fill="#39D353" class="ccdp ccd60"/>
+<text x="64" y="462" font-size="17" fill="#EEF8F0" class="ccdf ccd61">Regional Pitching Competition Participant</text>
+<text x="780" y="462" font-size="16" fill="#8FB09A" class="ccdf ccd62">DICT XI</text>
+<text x="1246" y="462" font-size="17" font-weight="700" fill="#26A641" text-anchor="end" class="ccdf ccd63">2025</text>
+<rect x="34" y="471" width="1212" height="1" fill="#112016"/>
+<rect x="34" y="481" width="18" height="18" rx="3" fill="#26A641" class="ccdp ccd64"/>
+<text x="64" y="496" font-size="17" fill="#EEF8F0" class="ccdf ccd65">Techstars Startup Weekend Social Impact Davao</text>
+<text x="780" y="496" font-size="16" fill="#8FB09A" class="ccdf ccd66">New Energy Nexus PH</text>
+<text x="1246" y="496" font-size="17" font-weight="700" fill="#26A641" text-anchor="end" class="ccdf ccd67">2025</text>
+</svg>
