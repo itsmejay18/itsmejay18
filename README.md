@@ -20,6 +20,10 @@
 </p>
 
 <p align="center">
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/ach-light.svg" /><img src="assets/ach-dark.svg" width="100%" alt="Achievements: Galaxy Brain, YOLO, Pull Shark, Quickdraw" /></picture>
+</p>
+
+<p align="center">
 <picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/grid-projects?username=itsmejay18&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/grid-projects?username=itsmejay18&mode=dark&v=2026-11-11" width="100%" alt="Projects" /></picture>
 </p>
 
