@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/grid-stats?username=itsmejay18&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/grid-stats?username=itsmejay18&mode=dark&v=2026-11-11" width="49%" alt="GitHub stats: commits, pull requests, issues, stars and repositories" /></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/stats-light.svg" /><img src="assets/stats-dark.svg" width="49%" alt="GitHub stats: commits, pull requests, issues, stars and 105 repositories" /></picture>
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/langs-light.svg" /><img src="assets/langs-dark.svg" width="49%" alt="Most used languages" /></picture>
 </p>
 
