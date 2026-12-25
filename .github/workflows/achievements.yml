@@ -1,0 +1,43 @@
+name: Update Achievements Card
+
+# Regenerates assets/achievements-dark.svg and assets/achievements-light.svg
+# from https://github.com/itsmejay18 so newly earned GitHub achievements
+# appear in the README automatically. Commits only when the badges change.
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "scripts/update_achievements.py"
+      - ".github/workflows/achievements.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Regenerate achievements card
+        run: python3 scripts/update_achievements.py
+
+      - name: Commit updated card
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/achievements-dark.svg assets/achievements-light.svg
+          if git diff --cached --quiet; then
+            echo "No achievement changes."
+            exit 0
+          fi
+          git commit -m "chore: update achievements card [skip ci]"
+          git push

@@ -20,7 +20,7 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/ach-light.svg" /><img src="assets/ach-dark.svg" width="100%" alt="Achievements: Galaxy Brain, YOLO, Pull Shark, Quickdraw" /></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/achievements-light.svg" /><img src="assets/achievements-dark.svg" width="100%" alt="Achievements: Galaxy Brain, YOLO, Pull Shark, Quickdraw" /></picture>
 </p>
 
 <p align="center">
